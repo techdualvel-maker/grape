@@ -134,6 +134,10 @@ footer{background:var(--deep);padding:clamp(72px,9vw,150px) var(--gap) 32px;posi
 .foot address{font-style:normal;font-size:1.15rem}
 .tel{display:inline-block;font-size:clamp(1.8rem,2.7vw,2.7rem);font-weight:300;line-height:1.2;margin-bottom:18px;white-space:nowrap}
 .foot li a{display:inline-block;padding:6px 0}
+.base .dev{display:inline-block;margin-left:1.5em}
+.base .dev a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.base .dev a:hover{text-decoration-thickness:2px}
+@media (max-width:520px){.base .dev{display:block;margin-left:0}}
 .foot li a:hover,.tel:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
 .base{margin-top:clamp(56px,7vw,112px);padding-top:22px;border-top:1px solid rgb(223 199 167/.25);display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap;font-size:1rem}
 

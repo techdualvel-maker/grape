@@ -108,7 +108,7 @@ ${body.replaceAll('BASE', b)}
 <div>${tel}<address>${address}</address>${link(map, 'Get directions')}</div>
 <ul><li><a href="${b}projects.html">Projects</a></li><li><a href="${b}services.html">Services</a></li><li><a href="${b}about.html">About</a></li><li><a href="${b}contact.html">Contact</a></li></ul>
 </div>
-<div class="base"><span>© ${new Date().getFullYear()} Grape Architecture</span><span>Egmore, Chennai</span></div>
+<div class="base"><span>© ${new Date().getFullYear()} Grape Architecture <span class="dev">Developed by <a href="https://dualvel.com/" target="_blank" rel="noopener">Dualvel</a></span></span><span>Egmore, Chennai</span></div>
 </footer>
 <script src="${b}assets/site.js"></script>
 </body>
